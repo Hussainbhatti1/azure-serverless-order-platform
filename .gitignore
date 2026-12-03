@@ -1,0 +1,17 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+*.tfvars
+!*.tfvars.example
+
+# Python and Azure Functions
+.venv/
+__pycache__/
+local.settings.json
+
+# macOS
+.DS_Store
